@@ -1,4 +1,4 @@
-### English
+# English
 
 For change the language of Wii nostalgia Project is very simple.
 
@@ -12,7 +12,7 @@ For change the language of Wii nostalgia Project is very simple.
 * Click the button with the wii logo and click "Wii console settings"
 * Go on the second page and select "Language"
 
-### Italian
+# Italian
 
 Per cambiare la lingua di Wii nostalgia project è molto semplice.
 
